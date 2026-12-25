@@ -21,7 +21,7 @@ jobs:
       - name: Collect site files
         run: |
           mkdir _site
-          cp -r index.html style.css lang.js spider.js .nojekyll assets projects _site/
+          cp -r index.html style.css lang.js .nojekyll assets _site/
       - name: Deploy
         uses: JamesIves/github-pages-deploy-action@v4
         with:
